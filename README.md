@@ -117,7 +117,7 @@ The payment services provides:
 
 * Counter of the number of items perchased
 * Histogram of the total number of items in each cart
-* Histogram of the total value of each cart
+
 
 To test the metrics use:
 
